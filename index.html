@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUANG WEB EDUKATIF S.R.L COURSE</title>
+<meta name="description" content="Katalog website edukatif untuk siswa SD - S.R.L COURSE">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="icon-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10 5.2c.6-.1 1.3-.2 2-.2 6.400 0 10 7 10 7a18 18 0 01-3 3.8M6.5 6.7C3.600 8.6 2 12 2 12s3.600 7 10 7c1.500 0 2.800-.4 4-1"/></symbol>
+  <symbol id="icon-buku" viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-9-1.500v14c4-.5 7 0 9 1.500 2-1.500 5-2 9-1.500v-14c-4-.5-7 0-9 1.500zM12 6v14"/></symbol>
+  <symbol id="icon-daftar" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="icon-atur" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="icon-kunci" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="icon-keluar" viewBox="0 0 24 24"><path d="M9 4H5v16h4M15 8l4 4-4 4M19 12H9"/></symbol>
+  <symbol id="icon-tambah" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="icon-naik" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></symbol>
+  <symbol id="icon-turun" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></symbol>
+</svg>
+
+<!-- ===== BLOK: LOGIN ===== -->
+<div id="halaman-login">
+  <header class="atas-login">
+    <div class="merek"><span class="logo tempat-logo"><svg class="ikon"><use href="#icon-buku"></use></svg></span><span class="tempat-nama">S.R.L COURSE</span></div>
+    <div class="kotak-token disembunyikan" id="kotak-token">
+      <span>Token masuk:</span><strong id="token-tampil"></strong>
+      <button type="button" class="tombol tombol-utama tombol-kecil" id="btn-salin-token">Salin</button>
+    </div>
+    <button type="button" class="tombol tombol-kuning" id="btn-masuk-admin"><svg class="ikon"><use href="#icon-kunci"></use></svg>Masuk Admin</button>
+  </header>
+  <main class="isi-login">
+    <div>
+      <h1 class="judul-utama">RUANG WEB EDUKATIF <span>S.R.L COURSE</span></h1>
+      <p>Belajar jadi seru! Temukan website pilihan sesuai kelas dan pelajaranmu.</p>
+      <svg class="ilustrasi" viewBox="0 0 520 300" role="img" aria-label="Anak-anak belajar dengan komputer, buku, dan pensil">
+        <ellipse cx="260" cy="278" rx="250" ry="18" fill="#cfe6ff"/>
+        <circle cx="62" cy="52" r="28" fill="#ffc93c"/>
+        <path d="M400 40l8 17 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z" fill="#f97316"/>
+        <rect x="188" y="92" width="144" height="100" rx="12" fill="#16284a"/><rect x="198" y="102" width="124" height="80" rx="6" fill="#7dd3fc"/>
+        <path d="M244 124l34 18-34 18z" fill="#fff"/><path d="M246 192h28l8 24h-44z" fill="#566889"/>
+        <rect x="40" y="214" width="440" height="20" rx="10" fill="#f97316"/><path d="M70 234h16v44H70zM434 234h16v44h-16z" fill="#c2410c"/>
+        <g><path d="M78 214c0-34 16-54 42-54s42 20 42 54z" fill="#16a34a"/><circle cx="120" cy="128" r="34" fill="#f6c49c"/><path d="M86 126c-2-30 20-42 38-40 22 2 34 18 30 40-14-4-26-12-32-22-8 12-20 20-36 22z" fill="#4a2c1d"/><circle cx="109" cy="132" r="4" fill="#16284a"/><circle cx="133" cy="132" r="4" fill="#16284a"/><path d="M110 144q11 10 22 0" stroke="#16284a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+        <g><path d="M358 214c0-34 16-54 42-54s42 20 42 54z" fill="#2563eb"/><circle cx="364" cy="118" r="14" fill="#2b1b12"/><circle cx="436" cy="118" r="14" fill="#2b1b12"/><circle cx="400" cy="128" r="34" fill="#e8ad80"/><path d="M366 122c2-26 18-36 34-36s32 10 34 36c-24-2-46-10-56-20-2 8-6 14-12 20z" fill="#2b1b12"/><circle cx="389" cy="132" r="4" fill="#16284a"/><circle cx="413" cy="132" r="4" fill="#16284a"/><path d="M390 144q11 10 22 0" stroke="#16284a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+        <rect x="166" y="198" width="62" height="16" rx="3" fill="#2563eb"/><rect x="172" y="184" width="52" height="14" rx="3" fill="#ffc93c"/>
+        <rect x="300" y="182" width="30" height="32" rx="5" fill="#a855f7"/><path d="M306 182l-6-34 9-2 6 36zM318 182l6-38 9 2-8 36z" fill="#ffc93c"/>
+      </svg>
+    </div>
+    <form class="kartu" id="form-pengguna" autocomplete="off">
+      <h2>Ayo Masuk! 👋</h2>
+      <div class="bidang"><label for="input-nama">Nama pengguna</label><input id="input-nama" class="input-teks" maxlength="50" required autocomplete="off"></div>
+      <div class="bidang"><label for="input-token">Token masuk</label>
+        <input id="input-token" class="input-teks" maxlength="20" required autocomplete="off" autocapitalize="characters" spellcheck="false">
+      </div>
+      <button class="tombol tombol-utama tombol-lebar" id="btn-masuk">Masuk</button>
+    </form>
+  </main>
+  <footer class="kaki">Dibuat oleh AHMAD SHOLEH, S.Pd.</footer>
+</div>
+
+<!-- ===== BLOK: LAYOUT ===== -->
+<div id="halaman-utama" class="disembunyikan">
+  <header class="kepala-app">
+    <div class="merek"><span class="logo tempat-logo"><svg class="ikon"><use href="#icon-buku"></use></svg></span><span class="tempat-nama">S.R.L COURSE</span></div>
+    <div class="kepala-kanan"><span class="sapa" id="nama-akun" data-kosongkan></span>
+      <button type="button" class="tombol tombol-bahaya tombol-kecil" id="btn-keluar"><svg class="ikon"><use href="#icon-keluar"></use></svg>Keluar</button></div>
+  </header>
+  <div class="rangka">
+    <nav class="sidebar khusus-admin" aria-label="Menu admin">
+      <button type="button" class="nav-item aktif" data-menu="katalog"><svg class="ikon"><use href="#icon-buku"></use></svg>Katalog Link</button>
+      <button type="button" class="nav-item" data-menu="master"><svg class="ikon"><use href="#icon-daftar"></use></svg>Kelas &amp; Mapel</button>
+      <button type="button" class="nav-item" data-menu="atur"><svg class="ikon"><use href="#icon-atur"></use></svg>Pengaturan</button>
+      <button type="button" class="nav-item bawah" id="btn-ke-password"><svg class="ikon"><use href="#icon-kunci"></use></svg>Ganti Password</button>
+    </nav>
+    <main class="area-konten">
+
+      <!-- ===== BLOK: M1_KATALOG ===== -->
+      <section id="menu-katalog" class="menu khusus-admin">
+        <h1 class="judul-halaman">Manajemen Katalog Link</h1>
+        <div class="rekap" id="rekap-katalog" data-kosongkan aria-label="Jumlah katalog"></div>
+        <div class="bilah-alat">
+          <button type="button" class="tombol tombol-utama" id="btn-tambah"><svg class="ikon"><use href="#icon-tambah"></use></svg>Tambah Katalog</button>
+          <button type="button" class="tombol tombol-hijau" id="btn-impor"><svg class="ikon"><use href="#icon-naik"></use></svg>Import Excel</button>
+          <button type="button" class="tombol tombol-kuning" id="btn-ekspor"><svg class="ikon"><use href="#icon-turun"></use></svg>Ekspor Excel</button>
+          <button type="button" class="tombol tombol-garis" id="btn-template">Download Template Excel</button>
+          <button type="button" class="tombol tombol-kuning disembunyikan" id="btn-kode-otomatis">Perbarui Kode Katalog</button>
+          <input id="cari-admin" class="input-teks" type="search" placeholder="Cari judul web..." aria-label="Cari judul web">
+          <select id="saring-jenis-admin" class="input-teks" aria-label="Filter jenis web" data-kosongkan style="max-width:240px"></select>
+          <select id="urut-admin" class="input-teks" aria-label="Urutan daftar" style="max-width:260px"><option value="baru">Urutkan: Terbaru dulu</option><option value="tampil">Urutkan: Sesuai tampilan pengguna</option></select>
+        </div>
+        <div class="kartu pembungkus-tabel kartu-tabel">
+          <table><thead><tr><th>Cover</th><th>Judul Web</th><th>Jenis</th><th>Mata Pelajaran</th><th>Kelas</th><th>Kode</th><th>Link</th><th>Aksi</th></tr></thead><tbody id="tabel-katalog"></tbody></table>
+        </div>
+      </section>
+
+      <!-- ===== BLOK: M2_MASTER ===== -->
+      <section id="menu-master" class="menu khusus-admin disembunyikan">
+        <h1 class="judul-halaman">Data Kelas &amp; Mata Pelajaran</h1>
+        <div class="dua-kolom">
+          <div class="kartu"><h2>Data Kelas</h2>
+            <form class="baris-tambah form-master" data-jenis="kelas"><input class="input-teks" maxlength="50" required placeholder="Nama kelas baru" aria-label="Nama kelas baru"><button class="tombol tombol-utama">Tambah</button></form>
+            <ul class="daftar" id="daftar-kelas" data-kosongkan></ul></div>
+          <div class="kartu"><h2>Kode Huruf Jenis Web</h2>
+            <p class="petunjuk">Kode katalog = huruf jenis web + huruf mata pelajaran + nomor (contoh BDM001). Huruf jenis dibuat otomatis, boleh diubah; kode semua katalog jenis itu ikut berubah. Tombol &uarr; &darr; mengatur jenis mana yang tampil lebih dulu dalam satu mata pelajaran.</p>
+            <ul class="daftar" id="daftar-kode" data-kosongkan></ul></div>
+          <div class="kartu"><h2>Data Mata Pelajaran</h2>
+            <form class="baris-tambah form-master" data-jenis="mapel"><input class="input-teks" maxlength="50" required placeholder="Mata pelajaran baru" aria-label="Mata pelajaran baru"><button class="tombol tombol-utama">Tambah</button></form>
+            <ul class="daftar" id="daftar-mapel" data-kosongkan></ul></div>
+        </div>
+      </section>
+
+      <!-- ===== BLOK: M3_PENGATURAN ===== -->
+      <section id="menu-atur" class="menu khusus-admin disembunyikan">
+        <h1 class="judul-halaman">Pengaturan Aplikasi</h1>
+        <div class="dua-kolom">
+          <form class="kartu" id="form-logo"><h2>Logo Bimbel</h2>
+            <p class="petunjuk">Pilih gambar, lihat pratinjaunya, lalu simpan.</p>
+            <div class="logo pratinjau-logo" id="pratinjau-logo" data-kosongkan></div>
+            <div class="bidang"><input type="file" id="file-logo" class="input-teks" accept="image/png,image/jpeg,image/webp" aria-label="Pilih logo"></div>
+            <button class="tombol tombol-utama" id="btn-simpan-logo" disabled>Simpan Logo</button></form>
+          <form class="kartu" id="form-token"><h2>Token Pengguna</h2>
+            <div class="bidang"><label for="input-token-baru">Token masuk seluruh pengguna</label><input id="input-token-baru" class="input-teks" maxlength="20" required autocomplete="off">
+              <span class="petunjuk">6 sampai 20 huruf atau angka. Huruf besar dan kecil dianggap sama.</span></div>
+            <button class="tombol tombol-utama" id="btn-simpan-token">Simpan Token</button></form>
+          <form class="kartu" id="form-wa"><h2>Bagikan ke WhatsApp</h2>
+            <div class="bidang"><label for="wa-saluran">Link Saluran WA</label><input id="wa-saluran" type="url" class="input-teks" maxlength="500" placeholder="https://whatsapp.com/channel/..."></div>
+            <div class="bidang"><label for="wa-aplikasi">Link aplikasi ini</label><input id="wa-aplikasi" type="url" class="input-teks" maxlength="500" placeholder="https://script.google.com/macros/s/.../exec">
+              <span class="petunjuk">Dicantumkan di pengumuman. Jika kosong, yang dicantumkan link website katalog.</span></div>
+            <button class="tombol tombol-utama" id="btn-simpan-wa">Simpan Link</button></form>
+          <form class="kartu" id="form-password"><h2>Password Admin</h2>
+            <div class="bidang"><label for="pw-lama">Password lama</label><input type="password" id="pw-lama" class="input-teks" required autocomplete="current-password"></div>
+            <div class="bidang"><label for="pw-baru">Password baru</label><input type="password" id="pw-baru" class="input-teks" required autocomplete="new-password"><span class="petunjuk">Minimal 8 karakter, memuat huruf dan angka.</span></div>
+            <div class="bidang"><label for="pw-ulang">Konfirmasi password baru</label><input type="password" id="pw-ulang" class="input-teks" required autocomplete="new-password"></div>
+            <button class="tombol tombol-utama" id="btn-simpan-password">Ubah Password</button></form>
+        </div>
+      </section>
+
+      <!-- ===== BLOK: PENGGUNA ===== -->
+      <section id="menu-jelajah" class="menu khusus-pengguna disembunyikan">
+        <div class="spanduk"><h1 id="sapaan" data-kosongkan></h1><p>Pilih website, klik kartunya, dan selamat belajar!</p></div>
+        <div class="saring">
+          <input id="cari-pengguna" class="input-teks" type="search" placeholder="🔍 Cari judul website..." aria-label="Cari judul website">
+          <select id="saring-mapel" class="input-teks" aria-label="Filter mata pelajaran" data-kosongkan></select>
+          <select id="saring-jenis" class="input-teks" aria-label="Filter jenis web" data-kosongkan></select>
+          <button type="button" class="tombol tombol-garis" id="btn-reset">Reset Filter</button>
+        </div>
+        <div class="deret-chip" id="chip-kelas" data-kosongkan></div>
+        <div id="grid-web" data-kosongkan></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- ===== BLOK: MODAL ===== -->
+<div class="tirai disembunyikan" id="modal-admin">
+  <form class="modal modal-sempit" id="form-admin"><h2>Masuk Admin</h2>
+    <div class="bidang"><label for="input-password">Password admin</label>
+      <div class="wadah-input-password"><input type="password" id="input-password" class="input-teks" required autocomplete="current-password">
+        <button type="button" class="btn-intip-password" onclick="togglePassword('input-password',this)" aria-label="Lihat password"><svg class="ikon"><use href="#icon-eye"></use></svg></button></div></div>
+    <div class="kaki-modal"><button type="button" class="tombol tombol-garis tutup">Batal</button><button class="tombol tombol-utama" id="btn-admin">Masuk</button></div>
+  </form>
+</div>
+
+<div class="tirai disembunyikan" id="modal-katalog">
+  <form class="modal" id="form-katalog"><h2 id="judul-form">Tambah Katalog</h2>
+    <div class="bidang"><label for="k-jenis">Jenis Web</label><input id="k-jenis" class="input-teks" maxlength="60" required placeholder="Contoh: Kuis Interaktif" list="saran-jenis"><datalist id="saran-jenis" data-kosongkan></datalist></div>
+    <div class="bidang"><label for="k-judul">Judul Web</label><input id="k-judul" class="input-teks" maxlength="120" required></div>
+    <div class="bidang"><label for="k-mapel">Mata Pelajaran</label><select id="k-mapel" class="input-teks" required data-kosongkan></select></div>
+    <div class="bidang"><label for="k-urutan">Nomor Kode (opsional)</label><input id="k-urutan" type="number" class="input-teks" min="1" max="9999" step="1" inputmode="numeric" placeholder="Kosongkan = nomor berikutnya">
+      <span class="petunjuk">Kode katalog: <b id="k-kode-prev">-</b> (huruf jenis web + huruf mata pelajaran + nomor). Nomor kecil tampil paling atas dalam jenis yang sama.</span></div>
+    <div class="bidang"><span class="label">Kategori Kelas</span><div class="pilihan-kelas" id="k-kelas" data-kosongkan></div></div>
+    <div class="bidang"><label for="k-link">Link Website</label><input id="k-link" type="url" class="input-teks" maxlength="1000" required placeholder="https://..."></div>
+    <div class="bidang"><label for="k-cover">Gambar Cover</label><span class="petunjuk">Gambar tampil utuh sesuai bentuk aslinya. Untuk sampul buku, pakai gambar tegak (misalnya 600 × 800 piksel).</span><input id="k-cover" type="file" class="input-teks" accept="image/png,image/jpeg,image/webp">
+      <img class="pratinjau-cover" id="k-pratinjau" alt="Pratinjau cover" referrerpolicy="no-referrer">
+      <div><button type="button" class="tombol tombol-bahaya tombol-kecil" id="btn-hapus-cover">Hapus gambar</button></div></div>
+    <div class="kaki-modal"><button type="button" class="tombol tombol-garis tutup">Batal</button><button class="tombol tombol-utama" id="btn-simpan-katalog">Simpan</button></div>
+  </form>
+</div>
+
+<div class="tirai disembunyikan" id="modal-impor">
+  <div class="modal modal-lebar"><h2>Import Data Katalog</h2>
+    <ol class="tahapan" id="tahapan"><li>Pilih File</li><li>Preview</li><li>Validasi</li><li>Konfirmasi</li><li>Hasil</li></ol>
+    <div id="isi-pilih">
+      <div class="bidang"><label for="file-impor">Pilih file Excel (.xlsx)</label><input type="file" id="file-impor" class="input-teks" accept=".xlsx"></div>
+      <p class="petunjuk">Gunakan format dari tombol Download Template Excel. Maksimal 500 baris.</p>
+    </div>
+    <div id="isi-impor" data-kosongkan></div>
+    <div class="kaki-modal"><button type="button" class="tombol tombol-garis tutup" id="btn-tutup-impor">Tutup</button><button type="button" class="tombol tombol-utama disembunyikan" id="btn-lanjut-impor">Lanjut</button></div>
+  </div>
+</div>
+
+<div class="tirai disembunyikan" id="modal-bagi">
+  <div class="modal"><h2>Bagikan ke WhatsApp</h2>
+    <div class="bagi-cover disembunyikan" id="bagi-cover">
+      <img id="bagi-gambar" alt="Cover katalog" referrerpolicy="no-referrer">
+      <a class="tombol tombol-garis tombol-kecil disembunyikan" id="link-unduh-cover"></a>
+    </div>
+    <div class="bidang"><label for="bagi-pesan">Pesan pengumuman (boleh diubah)</label><textarea id="bagi-pesan" class="input-teks" rows="11"></textarea></div>
+    <p class="petunjuk" id="bagi-petunjuk"></p>
+    <div class="kaki-modal"><button type="button" class="tombol tombol-garis tutup">Nanti saja</button>
+      <button type="button" class="tombol tombol-kuning" id="btn-salin-pesan">Salin Pesan</button>
+      <a class="tombol tombol-garis" id="link-chat" target="_blank" rel="noopener noreferrer">Kirim ke Chat/Grup</a>
+      <button type="button" class="tombol tombol-utama disembunyikan" id="btn-bagi-gambar">Bagikan Cover + Pesan</button>
+      <a class="tombol tombol-hijau" id="link-saluran" target="_blank" rel="noopener noreferrer">Salin &amp; Buka Saluran</a></div>
+  </div>
+</div>
+
+<div class="tirai disembunyikan" id="modal-tanya">
+  <form class="modal modal-sempit" id="form-tanya"><h2 id="tanya-judul" data-kosongkan></h2>
+    <p id="tanya-teks" data-kosongkan></p>
+    <input id="tanya-input" class="input-teks" maxlength="50" aria-label="Nama baru">
+    <div class="kaki-modal"><button type="button" class="tombol tombol-garis tutup">Batal</button><button class="tombol tombol-utama" id="btn-ya">Ya</button></div>
+  </form>
+</div>
+
+<div id="toast" class="disembunyikan" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
